@@ -1,0 +1,42 @@
+# Credenciales y entorno local (cada quien usa los suyos)
+backend/credentials.json
+backend/data/
+*.env
+.env.*
+!.env.example
+!backend/.env.example
+!visor-mapbiomas/.env.example
+!backend/credentials.example.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.conda/
+venv/
+env/
+.venv/
+
+# Frontend
+visor-mapbiomas/node_modules/
+visor-mapbiomas/dist/
+visor-mapbiomas/dist-ssr/
+*.local
+
+# Editores / SO
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs y temporales
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+estructura.txt
+TODO.TXT

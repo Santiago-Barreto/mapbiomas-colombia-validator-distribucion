@@ -1,0 +1,41 @@
+/**
+ * Catálogo de clases de cobertura MapBiomas (id, color, nivel jerárquico).
+ * Colores alineados con `backend/core/config.py` → PALETTE.
+ */
+
+export const LEYENDA_DATA = [
+  { id: 1, label: "Formación boscosa", color: "#1F8D49", level: 1 },
+  { id: 3, label: "Bosque", color: "#1F8D49", level: 2 },
+  { id: 5, label: "Manglar", color: "#04381D", level: 2 },
+  { id: 6, label: "Bosque inundable", color: "#026975", level: 2 },
+  { id: 49, label: "Vegetación leñosa sobre arena", color: "#02D659", level: 2 },
+  { id: 10, label: "Formación natural no boscosa", color: "#D6BC74", level: 1 },
+  { id: 11, label: "Formación natural no forestal inundable", color: "#519799", level: 2 },
+  { id: 12, label: "Formación herbácea", color: "#D6BC74", level: 2 },
+  { id: 32, label: "Planicie de marea hipersalina", color: "#FC8114", level: 2 },
+  { id: 29, label: "Afloramiento rocoso", color: "#FFAA5F", level: 2 },
+  { id: 50, label: "Vegetación herbácea sobre arena", color: "#AD5100", level: 2 },
+  { id: 13, label: "Otra formación natural no forestal", color: "#D89F5C", level: 2 },
+  { id: 81, label: "Herbazales o arbustales andinos", color: "#DFEB62", level: 2 },
+  { id: 82, label: "Herbazales o arbustales andinos inundables", color: "#6FC179", level: 2 },
+  { id: 14, label: "Área agropecuaria", color: "#FFEFC3", level: 1 },
+  { id: 9, label: "Silvicultura", color: "#7A5900", level: 2 },
+  { id: 15, label: "Pasto", color: "#EDDE8E", level: 2 },
+  { id: 18, label: "Agricultura", color: "#E974ED", level: 2 },
+  { id: 40, label: "Arroz", color: "#C71585", level: 2 },
+  { id: 35, label: "Palma aceitera", color: "#9065D0", level: 2 },
+  { id: 74, label: "Plátano y banano (beta)", color: "#BE83F7", level: 2 },
+  { id: 21, label: "Mosaico de agricultura o pasto", color: "#FFEFC3", level: 2 },
+  { id: 22, label: "Área sin vegetación", color: "#D4271E", level: 1 },
+  { id: 23, label: "Playas, dunas y bancos de arena", color: "#FFA07A", level: 2 },
+  { id: 24, label: "Infraestructura urbana", color: "#D4271E", level: 2 },
+  { id: 30, label: "Minería", color: "#9C0027", level: 2 },
+  { id: 75, label: "Parques solares", color: "#C12100", level: 2 },
+  { id: 68, label: "Otra área natural sin vegetación", color: "#E97A7A", level: 2 },
+  { id: 25, label: "Otra área sin vegetación", color: "#DB4D4F", level: 2 },
+  { id: 26, label: "Cuerpo de agua", color: "#2532E4", level: 1 },
+  { id: 33, label: "Río, lago u océano", color: "#2532E4", level: 2 },
+  { id: 31, label: "Acuicultura", color: "#091077", level: 2 },
+  { id: 34, label: "Glaciar y nival", color: "#93DFE6", level: 2 },
+  { id: 27, label: "No observado", color: "#FFFFFF", level: 1 },
+];

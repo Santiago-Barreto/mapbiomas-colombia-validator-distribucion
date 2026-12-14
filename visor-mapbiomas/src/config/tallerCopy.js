@@ -1,0 +1,30 @@
+/** Textos edición Comentarios por tema (Agua, Fuego, Degradación, Coberturas). */
+
+export const TALLER_COPY = {
+  bootTitle: "🗺️ GAIA · Comentarios",
+  bootSubtitle: "Cargando mapa…",
+  drawerTitle: "¿Qué observas en este lugar?",
+  drawerLead: "Elige el tema, el periodo y describe lo que observas.",
+  temaLabel: "Tema *",
+  periodoLabel: "Periodo *",
+  periodoDesde: "Desde",
+  periodoHasta: "Hasta",
+  nombreLabel: "Tu nombre *",
+  nombrePlaceholder: "Ej. Pepe",
+  comentarioLabel: "Comentarios *",
+  comentarioPlaceholder: "¿Qué dato interesante puedes contar?",
+  submitIdle: "📍 Guardar en el mapa",
+  submitSending: "📡 Guardando…",
+  alertSinTema: "Elige un tema: Agua, Fuego, Degradación o Coberturas.",
+  alertPeriodo: "El año 'Desde' no puede ser mayor que 'Hasta'.",
+  alertSinComentario: "Escribe tus comentarios sobre este lugar.",
+  alertSinNombre: "Indica tu nombre.",
+  alertOffline:
+    "Sin señal: tu respuesta quedó guardada en el dispositivo y se enviará al volver Internet.",
+  alertError: "No se pudo guardar. Intenta de nuevo.",
+  mapClickPopup: "📍 Lugar observado",
+  offlineQueue: "en borrador",
+  legendTitle: "Temas",
+  legendHint: "Toca un tema para ver solo sus comentarios.",
+  legendVerTodos: "Ver todos",
+};
